@@ -1,0 +1,2 @@
+id,text,normalized,expected,predicted,correct,rule_matches
+test-040,Bunu daha sonra bana söyle,bunu daha sonra bana söyle,OTHER,REMINDER,False,

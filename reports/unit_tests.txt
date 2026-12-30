@@ -1,0 +1,29 @@
+test_duplicate_normalized_text_rejected (test_evaluation.EvaluationTests.test_duplicate_normalized_text_rejected) ... ok
+test_empty_label_rejected (test_evaluation.EvaluationTests.test_empty_label_rejected) ... ok
+test_evaluate_baseline_outputs (test_evaluation.EvaluationTests.test_evaluate_baseline_outputs) ... ok
+test_extra_id_rejected (test_evaluation.EvaluationTests.test_extra_id_rejected) ... ok
+test_import_duplicate_rejected (test_evaluation.EvaluationTests.test_import_duplicate_rejected) ... ok
+test_import_unknown_label_rejected (test_evaluation.EvaluationTests.test_import_unknown_label_rejected) ... ok
+test_missing_id_rejected (test_evaluation.EvaluationTests.test_missing_id_rejected) ... ok
+test_perfect_metrics (test_evaluation.EvaluationTests.test_perfect_metrics) ... ok
+test_prompt_has_no_row_labels (test_evaluation.EvaluationTests.test_prompt_has_no_row_labels) ... ok
+test_real_import_path_with_synthetic_fixture (test_evaluation.EvaluationTests.test_real_import_path_with_synthetic_fixture) ... ok
+test_valid_dataset (test_evaluation.EvaluationTests.test_valid_dataset) ... ok
+test_wrong_prediction_metrics (test_evaluation.EvaluationTests.test_wrong_prediction_metrics) ... ok
+test_alarm_time (test_nlp.IntentTests.test_alarm_time) ... ok
+test_all_supported_labels (test_nlp.IntentTests.test_all_supported_labels) ... ok
+test_ambiguous_intent (test_nlp.IntentTests.test_ambiguous_intent) ... ok
+test_empty_other (test_nlp.IntentTests.test_empty_other) ... ok
+test_invalid_time_is_not_extracted (test_nlp.IntentTests.test_invalid_time_is_not_extracted) ... ok
+test_other_no_slots (test_nlp.IntentTests.test_other_no_slots) ... ok
+test_timer_duration (test_nlp.IntentTests.test_timer_duration) ... ok
+test_empty (test_nlp.NormalizationTests.test_empty) ... ok
+test_preserve_turkish_diacritics (test_nlp.NormalizationTests.test_preserve_turkish_diacritics) ... ok
+test_turkish_casing (test_nlp.NormalizationTests.test_turkish_casing) ... ok
+test_unicode_composition (test_nlp.NormalizationTests.test_unicode_composition) ... ok
+test_whitespace_and_apostrophe (test_nlp.NormalizationTests.test_whitespace_and_apostrophe) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.009s
+
+OK

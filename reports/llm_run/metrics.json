@@ -1,0 +1,99 @@
+{
+  "examples": 60,
+  "correct": 59,
+  "accuracy": 0.9833333333333333,
+  "macro_f1": 0.9832915622389308,
+  "macro_f1_policy": "Unweighted average over labels with nonzero reference support.",
+  "per_label": {
+    "WEATHER": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 10
+    },
+    "ALARM": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 10
+    },
+    "TIMER": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 10
+    },
+    "REMINDER": {
+      "precision": 0.9,
+      "recall": 1.0,
+      "f1": 0.9473684210526316,
+      "support": 9
+    },
+    "DEVICE_CONTROL": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 10
+    },
+    "OTHER": {
+      "precision": 1.0,
+      "recall": 0.9090909090909091,
+      "f1": 0.9523809523809523,
+      "support": 11
+    }
+  },
+  "confusion_matrix": {
+    "WEATHER": {
+      "WEATHER": 10,
+      "ALARM": 0,
+      "TIMER": 0,
+      "REMINDER": 0,
+      "DEVICE_CONTROL": 0,
+      "OTHER": 0
+    },
+    "ALARM": {
+      "WEATHER": 0,
+      "ALARM": 10,
+      "TIMER": 0,
+      "REMINDER": 0,
+      "DEVICE_CONTROL": 0,
+      "OTHER": 0
+    },
+    "TIMER": {
+      "WEATHER": 0,
+      "ALARM": 0,
+      "TIMER": 10,
+      "REMINDER": 0,
+      "DEVICE_CONTROL": 0,
+      "OTHER": 0
+    },
+    "REMINDER": {
+      "WEATHER": 0,
+      "ALARM": 0,
+      "TIMER": 0,
+      "REMINDER": 9,
+      "DEVICE_CONTROL": 0,
+      "OTHER": 0
+    },
+    "DEVICE_CONTROL": {
+      "WEATHER": 0,
+      "ALARM": 0,
+      "TIMER": 0,
+      "REMINDER": 0,
+      "DEVICE_CONTROL": 10,
+      "OTHER": 0
+    },
+    "OTHER": {
+      "WEATHER": 0,
+      "ALARM": 0,
+      "TIMER": 0,
+      "REMINDER": 1,
+      "DEVICE_CONTROL": 0,
+      "OTHER": 10
+    }
+  },
+  "source": "imported_predictions:GPT-6.2 Sol",
+  "dataset": "test.csv",
+  "dataset_sha256": "a5deda37dbe52dedb7b7a5ad67413b8063e8e39464953cb6aa5a1ffcaccd6a0c",
+  "predictions_sha256": "f0907749a1171ebda547e7b687a15a7bcae456471d00dfdbb6f8606284faca81"
+}

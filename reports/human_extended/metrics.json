@@ -1,0 +1,98 @@
+{
+  "examples": 14,
+  "correct": 12,
+  "accuracy": 0.8571428571428571,
+  "macro_f1": 0.8095238095238094,
+  "macro_f1_policy": "Unweighted average over labels with nonzero reference support.",
+  "per_label": {
+    "WEATHER": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 2
+    },
+    "ALARM": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1
+    },
+    "TIMER": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 2
+    },
+    "REMINDER": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1
+    },
+    "DEVICE_CONTROL": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 2
+    },
+    "OTHER": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1": 0.8571428571428571,
+      "support": 6
+    }
+  },
+  "confusion_matrix": {
+    "WEATHER": {
+      "WEATHER": 2,
+      "ALARM": 0,
+      "TIMER": 0,
+      "REMINDER": 0,
+      "DEVICE_CONTROL": 0,
+      "OTHER": 0
+    },
+    "ALARM": {
+      "WEATHER": 0,
+      "ALARM": 1,
+      "TIMER": 0,
+      "REMINDER": 0,
+      "DEVICE_CONTROL": 0,
+      "OTHER": 0
+    },
+    "TIMER": {
+      "WEATHER": 0,
+      "ALARM": 0,
+      "TIMER": 2,
+      "REMINDER": 0,
+      "DEVICE_CONTROL": 0,
+      "OTHER": 0
+    },
+    "REMINDER": {
+      "WEATHER": 0,
+      "ALARM": 0,
+      "TIMER": 0,
+      "REMINDER": 1,
+      "DEVICE_CONTROL": 0,
+      "OTHER": 0
+    },
+    "DEVICE_CONTROL": {
+      "WEATHER": 0,
+      "ALARM": 0,
+      "TIMER": 0,
+      "REMINDER": 0,
+      "DEVICE_CONTROL": 0,
+      "OTHER": 2
+    },
+    "OTHER": {
+      "WEATHER": 0,
+      "ALARM": 0,
+      "TIMER": 0,
+      "REMINDER": 0,
+      "DEVICE_CONTROL": 0,
+      "OTHER": 6
+    }
+  },
+  "source": "rule_based_v1",
+  "dataset": "human_test_extended.csv",
+  "dataset_sha256": "d9b86a60e89dc8c24f8dccb0e6b4999c731cbca6f93284b3fa0d92da81d4c78f"
+}

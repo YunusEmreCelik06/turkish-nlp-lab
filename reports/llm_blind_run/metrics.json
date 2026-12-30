@@ -1,0 +1,99 @@
+{
+  "examples": 60,
+  "correct": 60,
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "macro_f1_policy": "Unweighted average over labels with nonzero reference support.",
+  "per_label": {
+    "WEATHER": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 10
+    },
+    "ALARM": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 10
+    },
+    "TIMER": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 10
+    },
+    "REMINDER": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 9
+    },
+    "DEVICE_CONTROL": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 10
+    },
+    "OTHER": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 11
+    }
+  },
+  "confusion_matrix": {
+    "WEATHER": {
+      "WEATHER": 10,
+      "ALARM": 0,
+      "TIMER": 0,
+      "REMINDER": 0,
+      "DEVICE_CONTROL": 0,
+      "OTHER": 0
+    },
+    "ALARM": {
+      "WEATHER": 0,
+      "ALARM": 10,
+      "TIMER": 0,
+      "REMINDER": 0,
+      "DEVICE_CONTROL": 0,
+      "OTHER": 0
+    },
+    "TIMER": {
+      "WEATHER": 0,
+      "ALARM": 0,
+      "TIMER": 10,
+      "REMINDER": 0,
+      "DEVICE_CONTROL": 0,
+      "OTHER": 0
+    },
+    "REMINDER": {
+      "WEATHER": 0,
+      "ALARM": 0,
+      "TIMER": 0,
+      "REMINDER": 9,
+      "DEVICE_CONTROL": 0,
+      "OTHER": 0
+    },
+    "DEVICE_CONTROL": {
+      "WEATHER": 0,
+      "ALARM": 0,
+      "TIMER": 0,
+      "REMINDER": 0,
+      "DEVICE_CONTROL": 10,
+      "OTHER": 0
+    },
+    "OTHER": {
+      "WEATHER": 0,
+      "ALARM": 0,
+      "TIMER": 0,
+      "REMINDER": 0,
+      "DEVICE_CONTROL": 0,
+      "OTHER": 11
+    }
+  },
+  "source": "imported_predictions:GPT-6.2 Sol",
+  "dataset": "test_blind.csv",
+  "dataset_sha256": "796aa970af95b0dd80614850f466a76e8eb68f1941ebcf781db20d47316dc5ea",
+  "predictions_sha256": "45db4b63a957cb90fe541d26563e0b784df9a127331124088114549c4c2862ef"
+}

@@ -1,0 +1,3 @@
+id,text,normalized,expected,predicted,correct,rule_matches
+human-013,hucresel verıyı ac,hucresel verıyı ac,DEVICE_CONTROL,OTHER,False,
+human-014,telefonu tıtresım moduna al,telefonu tıtresım moduna al,DEVICE_CONTROL,OTHER,False,

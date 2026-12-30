@@ -1,0 +1,13 @@
+id,text,intent
+human-001,HAVA DURUMU,WEATHER
+human-002,BUGUN HAVA YAGMURLU MU?,WEATHER
+human-003,MEVSIMLER,OTHER
+human-004,Su anda hangi mevsimdeyiz? yaz ne zaman baslayacak.,OTHER
+human-005,MUZIK,OTHER
+human-006,BANA MOTIVE- YING YANG PARCASINI AC,OTHER
+human-007,SAAT,OTHER
+human-008,1 OCAK SAAT 06:00 ALARM KUR,ALARM
+human-009,ZAMANLAYICI,TIMER
+human-010,5 DAKIKALIK ZAMANLAYICI KUR,TIMER
+human-011,HATIRLATICI,REMINDER
+human-012,Haftaya sali aksami arkaslarim ile planim var,OTHER

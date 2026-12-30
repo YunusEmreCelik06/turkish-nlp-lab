@@ -1,0 +1,12 @@
+id,text,normalized,expected,predicted,correct,rule_matches
+blind-009,Çalar saati yediye ayarla,çalar saati yediye ayarla,ALARM,OTHER,False,
+blind-015,Dışarı çıkarken şemsiye almalı mıyım?,dışarı çıkarken şemsiye almalı mıyım?,WEATHER,OTHER,False,
+blind-018,Işık hızını açıklar mısın?,ışık hızını açıklar mısın?,OTHER,DEVICE_CONTROL,False,DEVICE_CONTROL
+blind-021,Isparta için meteoroloji tahmini,ısparta için meteoroloji tahmini,WEATHER,OTHER,False,
+blind-027,"Alarm nedir, kelime anlamı?","alarm nedir, kelime anlamı?",OTHER,ALARM,False,ALARM
+blind-028,10 dakika sonra süre bitsin,10 dakika sonra süre bitsin,TIMER,OTHER,False,
+blind-035,Yemek için dört dakikalık süre başlat,yemek için dört dakikalık süre başlat,TIMER,OTHER,False,
+blind-039,Odayı aydınlat,odayı aydınlat,DEVICE_CONTROL,OTHER,False,
+blind-050,Ses seviyesini yükselt,ses seviyesini yükselt,DEVICE_CONTROL,OTHER,False,
+blind-053,"Yedide kalkmam lazım, beni kaldır","yedide kalkmam lazım, beni kaldır",ALARM,OTHER,False,
+blind-058,Yarın faturayı ödemem gerektiğini bana bildir,yarın faturayı ödemem gerektiğini bana bildir,REMINDER,OTHER,False,

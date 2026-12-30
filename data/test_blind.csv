@@ -1,0 +1,61 @@
+id,text,intent
+blind-001,IŞIKLARI KAPAT!,DEVICE_CONTROL
+blind-002,Kronometreyi sıfırla,TIMER
+blind-003,Akşam sıcaklık düşecek mi?,WEATHER
+blind-004,bluetooth'u aç,DEVICE_CONTROL
+blind-005,Bana su almayı hatırlatır mısın?,REMINDER
+blind-006,Rüzgâr çok kuvvetli mi?,WEATHER
+blind-007,Hava kaç derece şimdi?,WEATHER
+blind-008,Havaalanı nerede?,OTHER
+blind-009,Çalar saati yediye ayarla,ALARM
+blind-010,"Kalan zamanı göster, sayaç",TIMER
+blind-011,Yarın yağmur yağıp yağmayacağını söyle ve alarm kur,OTHER
+blind-012,Sabah hava soğuk olur mu?,WEATHER
+blind-013,2 saat say,TIMER
+blind-014,Pazartesi alarmımı iptal et,ALARM
+blind-015,Dışarı çıkarken şemsiye almalı mıyım?,WEATHER
+blind-016,Cumartesi kitabı iade etmeyi unutmayayım,REMINDER
+blind-017,12 dakika geri sayım yap,TIMER
+blind-018,Işık hızını açıklar mısın?,OTHER
+blind-019,5 dakika tutar mısın?,TIMER
+blind-020,Telefonun ekranını kapat,DEVICE_CONTROL
+blind-021,Isparta için meteoroloji tahmini,WEATHER
+blind-022,Alarm 08:10 olsun,ALARM
+blind-023,hatirlatma ekle,REMINDER
+blind-024,Pazar günü kar yağar mı?,WEATHER
+blind-025,yarın yagmur var mı,WEATHER
+blind-026,İZMİR'DE HAVA NASIL?,WEATHER
+blind-027,"Alarm nedir, kelime anlamı?",OTHER
+blind-028,10 dakika sonra süre bitsin,TIMER
+blind-029,Akşam kapıyı kilitlemeyi hatırlatsana,REMINDER
+blind-030,Yarın 17:20'de ödevi hatırlat,REMINDER
+blind-031,ALARM KUR LÜTFEN,ALARM
+blind-032,İstanbul'un nüfusu kaç?,OTHER
+blind-033,Bunu daha sonra bana söyle,OTHER
+blind-034,07.00'de çalsın ve beni uyandırsın,ALARM
+blind-035,Yemek için dört dakikalık süre başlat,TIMER
+blind-036,Mutfağın ışığını aç,DEVICE_CONTROL
+blind-037,Hafta içi alarmı aç,ALARM
+blind-038,zamanlayici durdur,TIMER
+blind-039,Odayı aydınlat,DEVICE_CONTROL
+blind-040,Market listesini hatırlatmayı iptal et,REMINDER
+blind-041,Hatırlat ve zamanlayıcı başlat,OTHER
+blind-042,90 saniye zamanlayıcı kur,TIMER
+blind-043,yarin beni uyandir,ALARM
+blind-044,Berlin'de hava tahmini,WEATHER
+blind-045,Perşembe randevumu anımsat,REMINDER
+blind-046,Zaman nedir?,OTHER
+blind-047,Bunu kapat,OTHER
+blind-048,Bir dakika geri say,TIMER
+blind-049,Ekranın parlaklığını azalt,DEVICE_CONTROL
+blind-050,Ses seviyesini yükselt,DEVICE_CONTROL
+blind-051,Beni 06:45'te uyandırır mısın?,ALARM
+blind-052,WiFi'yi kapatır mısın?,DEVICE_CONTROL
+blind-053,"Yedide kalkmam lazım, beni kaldır",ALARM
+blind-054,Sesi biraz artır,DEVICE_CONTROL
+blind-055,Bana bir fıkra anlat,OTHER
+blind-056,Hatırlatmalarımı göster,REMINDER
+blind-057,Yazdığım metni İngilizceye çevir,OTHER
+blind-058,Yarın faturayı ödemem gerektiğini bana bildir,REMINDER
+blind-059,Sabahki alarmımı kaldır,ALARM
+blind-060,Lambanın ışığını kıs,DEVICE_CONTROL

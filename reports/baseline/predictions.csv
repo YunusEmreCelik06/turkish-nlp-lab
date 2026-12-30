@@ -1,0 +1,61 @@
+id,text,normalized,expected,predicted,correct,rule_matches
+test-001,İZMİR'DE HAVA NASIL?,izmir'de hava nasıl?,WEATHER,WEATHER,True,WEATHER
+test-002,yarın yagmur var mı,yarın yagmur var mı,WEATHER,WEATHER,True,WEATHER
+test-003,Akşam sıcaklık düşecek mi?,akşam sıcaklık düşecek mi?,WEATHER,WEATHER,True,WEATHER
+test-004,Pazar günü kar yağar mı?,pazar günü kar yağar mı?,WEATHER,WEATHER,True,WEATHER
+test-005,Hava kaç derece şimdi?,hava kaç derece şimdi?,WEATHER,WEATHER,True,WEATHER
+test-006,Dışarı çıkarken şemsiye almalı mıyım?,dışarı çıkarken şemsiye almalı mıyım?,WEATHER,OTHER,False,
+test-007,Berlin'de hava tahmini,berlin'de hava tahmini,WEATHER,WEATHER,True,WEATHER
+test-008,Rüzgâr çok kuvvetli mi?,rüzgâr çok kuvvetli mi?,WEATHER,WEATHER,True,WEATHER
+test-009,Sabah hava soğuk olur mu?,sabah hava soğuk olur mu?,WEATHER,WEATHER,True,WEATHER
+test-010,Isparta için meteoroloji tahmini,ısparta için meteoroloji tahmini,WEATHER,OTHER,False,
+test-011,Beni 06:45'te uyandırır mısın?,beni 06:45'te uyandırır mısın?,ALARM,ALARM,True,ALARM
+test-012,ALARM KUR LÜTFEN,alarm kur lütfen,ALARM,ALARM,True,ALARM
+test-013,Sabahki alarmımı kaldır,sabahki alarmımı kaldır,ALARM,ALARM,True,ALARM
+test-014,Alarm 08:10 olsun,alarm 08:10 olsun,ALARM,ALARM,True,ALARM
+test-015,yarin beni uyandir,yarin beni uyandir,ALARM,ALARM,True,ALARM
+test-016,"Yedide kalkmam lazım, beni kaldır","yedide kalkmam lazım, beni kaldır",ALARM,OTHER,False,
+test-017,Hafta içi alarmı aç,hafta içi alarmı aç,ALARM,ALARM,True,ALARM
+test-018,Pazartesi alarmımı iptal et,pazartesi alarmımı iptal et,ALARM,ALARM,True,ALARM
+test-019,07.00'de çalsın ve beni uyandırsın,07.00'de çalsın ve beni uyandırsın,ALARM,ALARM,True,ALARM
+test-020,Çalar saati yediye ayarla,çalar saati yediye ayarla,ALARM,OTHER,False,
+test-021,12 dakika geri sayım yap,12 dakika geri sayım yap,TIMER,TIMER,True,TIMER
+test-022,90 saniye zamanlayıcı kur,90 saniye zamanlayıcı kur,TIMER,TIMER,True,TIMER
+test-023,zamanlayici durdur,zamanlayici durdur,TIMER,TIMER,True,TIMER
+test-024,5 dakika tutar mısın?,5 dakika tutar mısın?,TIMER,TIMER,True,TIMER
+test-025,2 saat say,2 saat say,TIMER,TIMER,True,TIMER
+test-026,"Kalan zamanı göster, sayaç","kalan zamanı göster, sayaç",TIMER,TIMER,True,TIMER
+test-027,Kronometreyi sıfırla,kronometreyi sıfırla,TIMER,TIMER,True,TIMER
+test-028,Yemek için dört dakikalık süre başlat,yemek için dört dakikalık süre başlat,TIMER,OTHER,False,
+test-029,10 dakika sonra süre bitsin,10 dakika sonra süre bitsin,TIMER,OTHER,False,
+test-030,Bir dakika geri say,bir dakika geri say,TIMER,TIMER,True,TIMER
+test-031,Yarın 17:20'de ödevi hatırlat,yarın 17:20'de ödevi hatırlat,REMINDER,REMINDER,True,REMINDER
+test-032,Akşam kapıyı kilitlemeyi hatırlatsana,akşam kapıyı kilitlemeyi hatırlatsana,REMINDER,REMINDER,True,REMINDER
+test-033,hatirlatma ekle,hatirlatma ekle,REMINDER,REMINDER,True,REMINDER
+test-034,Cumartesi kitabı iade etmeyi unutmayayım,cumartesi kitabı iade etmeyi unutmayayım,REMINDER,REMINDER,True,REMINDER
+test-035,Perşembe randevumu anımsat,perşembe randevumu anımsat,REMINDER,REMINDER,True,REMINDER
+test-036,Hatırlatmalarımı göster,hatırlatmalarımı göster,REMINDER,REMINDER,True,REMINDER
+test-037,Yarın faturayı ödemem gerektiğini bana bildir,yarın faturayı ödemem gerektiğini bana bildir,REMINDER,OTHER,False,
+test-038,Bana su almayı hatırlatır mısın?,bana su almayı hatırlatır mısın?,REMINDER,REMINDER,True,REMINDER
+test-039,Market listesini hatırlatmayı iptal et,market listesini hatırlatmayı iptal et,REMINDER,REMINDER,True,REMINDER
+test-040,Bunu daha sonra bana söyle,bunu daha sonra bana söyle,OTHER,OTHER,True,
+test-041,IŞIKLARI KAPAT!,ışıkları kapat!,DEVICE_CONTROL,DEVICE_CONTROL,True,DEVICE_CONTROL
+test-042,Mutfağın ışığını aç,mutfağın ışığını aç,DEVICE_CONTROL,DEVICE_CONTROL,True,DEVICE_CONTROL
+test-043,bluetooth'u aç,bluetooth'u aç,DEVICE_CONTROL,DEVICE_CONTROL,True,DEVICE_CONTROL
+test-044,WiFi'yi kapatır mısın?,wifi'yi kapatır mısın?,DEVICE_CONTROL,DEVICE_CONTROL,True,DEVICE_CONTROL
+test-045,Sesi biraz artır,sesi biraz artır,DEVICE_CONTROL,DEVICE_CONTROL,True,DEVICE_CONTROL
+test-046,Ekranın parlaklığını azalt,ekranın parlaklığını azalt,DEVICE_CONTROL,DEVICE_CONTROL,True,DEVICE_CONTROL
+test-047,Lambanın ışığını kıs,lambanın ışığını kıs,DEVICE_CONTROL,DEVICE_CONTROL,True,DEVICE_CONTROL
+test-048,Odayı aydınlat,odayı aydınlat,DEVICE_CONTROL,OTHER,False,
+test-049,Telefonun ekranını kapat,telefonun ekranını kapat,DEVICE_CONTROL,DEVICE_CONTROL,True,DEVICE_CONTROL
+test-050,Ses seviyesini yükselt,ses seviyesini yükselt,DEVICE_CONTROL,OTHER,False,
+test-051,Havaalanı nerede?,havaalanı nerede?,OTHER,OTHER,True,
+test-052,"Alarm nedir, kelime anlamı?","alarm nedir, kelime anlamı?",OTHER,ALARM,False,ALARM
+test-053,Yarın yağmur yağıp yağmayacağını söyle ve alarm kur,yarın yağmur yağıp yağmayacağını söyle ve alarm kur,OTHER,OTHER,True,WEATHER|ALARM
+test-054,Bana bir fıkra anlat,bana bir fıkra anlat,OTHER,OTHER,True,
+test-055,Yazdığım metni İngilizceye çevir,yazdığım metni ingilizceye çevir,OTHER,OTHER,True,
+test-056,Bunu kapat,bunu kapat,OTHER,OTHER,True,
+test-057,İstanbul'un nüfusu kaç?,istanbul'un nüfusu kaç?,OTHER,OTHER,True,
+test-058,Işık hızını açıklar mısın?,ışık hızını açıklar mısın?,OTHER,DEVICE_CONTROL,False,DEVICE_CONTROL
+test-059,Zaman nedir?,zaman nedir?,OTHER,OTHER,True,
+test-060,Hatırlat ve zamanlayıcı başlat,hatırlat ve zamanlayıcı başlat,OTHER,OTHER,True,TIMER|REMINDER

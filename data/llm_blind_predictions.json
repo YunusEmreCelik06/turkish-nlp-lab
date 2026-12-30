@@ -1,0 +1,242 @@
+﻿[
+    {
+        "id":  "blind-001",
+        "intent":  "DEVICE_CONTROL"
+    },
+    {
+        "id":  "blind-002",
+        "intent":  "TIMER"
+    },
+    {
+        "id":  "blind-003",
+        "intent":  "WEATHER"
+    },
+    {
+        "id":  "blind-004",
+        "intent":  "DEVICE_CONTROL"
+    },
+    {
+        "id":  "blind-005",
+        "intent":  "REMINDER"
+    },
+    {
+        "id":  "blind-006",
+        "intent":  "WEATHER"
+    },
+    {
+        "id":  "blind-007",
+        "intent":  "WEATHER"
+    },
+    {
+        "id":  "blind-008",
+        "intent":  "OTHER"
+    },
+    {
+        "id":  "blind-009",
+        "intent":  "ALARM"
+    },
+    {
+        "id":  "blind-010",
+        "intent":  "TIMER"
+    },
+    {
+        "id":  "blind-011",
+        "intent":  "OTHER"
+    },
+    {
+        "id":  "blind-012",
+        "intent":  "WEATHER"
+    },
+    {
+        "id":  "blind-013",
+        "intent":  "TIMER"
+    },
+    {
+        "id":  "blind-014",
+        "intent":  "ALARM"
+    },
+    {
+        "id":  "blind-015",
+        "intent":  "WEATHER"
+    },
+    {
+        "id":  "blind-016",
+        "intent":  "REMINDER"
+    },
+    {
+        "id":  "blind-017",
+        "intent":  "TIMER"
+    },
+    {
+        "id":  "blind-018",
+        "intent":  "OTHER"
+    },
+    {
+        "id":  "blind-019",
+        "intent":  "TIMER"
+    },
+    {
+        "id":  "blind-020",
+        "intent":  "DEVICE_CONTROL"
+    },
+    {
+        "id":  "blind-021",
+        "intent":  "WEATHER"
+    },
+    {
+        "id":  "blind-022",
+        "intent":  "ALARM"
+    },
+    {
+        "id":  "blind-023",
+        "intent":  "REMINDER"
+    },
+    {
+        "id":  "blind-024",
+        "intent":  "WEATHER"
+    },
+    {
+        "id":  "blind-025",
+        "intent":  "WEATHER"
+    },
+    {
+        "id":  "blind-026",
+        "intent":  "WEATHER"
+    },
+    {
+        "id":  "blind-027",
+        "intent":  "OTHER"
+    },
+    {
+        "id":  "blind-028",
+        "intent":  "TIMER"
+    },
+    {
+        "id":  "blind-029",
+        "intent":  "REMINDER"
+    },
+    {
+        "id":  "blind-030",
+        "intent":  "REMINDER"
+    },
+    {
+        "id":  "blind-031",
+        "intent":  "ALARM"
+    },
+    {
+        "id":  "blind-032",
+        "intent":  "OTHER"
+    },
+    {
+        "id":  "blind-033",
+        "intent":  "OTHER"
+    },
+    {
+        "id":  "blind-034",
+        "intent":  "ALARM"
+    },
+    {
+        "id":  "blind-035",
+        "intent":  "TIMER"
+    },
+    {
+        "id":  "blind-036",
+        "intent":  "DEVICE_CONTROL"
+    },
+    {
+        "id":  "blind-037",
+        "intent":  "ALARM"
+    },
+    {
+        "id":  "blind-038",
+        "intent":  "TIMER"
+    },
+    {
+        "id":  "blind-039",
+        "intent":  "DEVICE_CONTROL"
+    },
+    {
+        "id":  "blind-040",
+        "intent":  "REMINDER"
+    },
+    {
+        "id":  "blind-041",
+        "intent":  "OTHER"
+    },
+    {
+        "id":  "blind-042",
+        "intent":  "TIMER"
+    },
+    {
+        "id":  "blind-043",
+        "intent":  "ALARM"
+    },
+    {
+        "id":  "blind-044",
+        "intent":  "WEATHER"
+    },
+    {
+        "id":  "blind-045",
+        "intent":  "REMINDER"
+    },
+    {
+        "id":  "blind-046",
+        "intent":  "OTHER"
+    },
+    {
+        "id":  "blind-047",
+        "intent":  "OTHER"
+    },
+    {
+        "id":  "blind-048",
+        "intent":  "TIMER"
+    },
+    {
+        "id":  "blind-049",
+        "intent":  "DEVICE_CONTROL"
+    },
+    {
+        "id":  "blind-050",
+        "intent":  "DEVICE_CONTROL"
+    },
+    {
+        "id":  "blind-051",
+        "intent":  "ALARM"
+    },
+    {
+        "id":  "blind-052",
+        "intent":  "DEVICE_CONTROL"
+    },
+    {
+        "id":  "blind-053",
+        "intent":  "ALARM"
+    },
+    {
+        "id":  "blind-054",
+        "intent":  "DEVICE_CONTROL"
+    },
+    {
+        "id":  "blind-055",
+        "intent":  "OTHER"
+    },
+    {
+        "id":  "blind-056",
+        "intent":  "REMINDER"
+    },
+    {
+        "id":  "blind-057",
+        "intent":  "OTHER"
+    },
+    {
+        "id":  "blind-058",
+        "intent":  "REMINDER"
+    },
+    {
+        "id":  "blind-059",
+        "intent":  "ALARM"
+    },
+    {
+        "id":  "blind-060",
+        "intent":  "DEVICE_CONTROL"
+    }
+]

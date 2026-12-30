@@ -1,0 +1,12 @@
+id,text,normalized,expected,predicted,correct,rule_matches
+test-006,Dışarı çıkarken şemsiye almalı mıyım?,dışarı çıkarken şemsiye almalı mıyım?,WEATHER,OTHER,False,
+test-010,Isparta için meteoroloji tahmini,ısparta için meteoroloji tahmini,WEATHER,OTHER,False,
+test-016,"Yedide kalkmam lazım, beni kaldır","yedide kalkmam lazım, beni kaldır",ALARM,OTHER,False,
+test-020,Çalar saati yediye ayarla,çalar saati yediye ayarla,ALARM,OTHER,False,
+test-028,Yemek için dört dakikalık süre başlat,yemek için dört dakikalık süre başlat,TIMER,OTHER,False,
+test-029,10 dakika sonra süre bitsin,10 dakika sonra süre bitsin,TIMER,OTHER,False,
+test-037,Yarın faturayı ödemem gerektiğini bana bildir,yarın faturayı ödemem gerektiğini bana bildir,REMINDER,OTHER,False,
+test-048,Odayı aydınlat,odayı aydınlat,DEVICE_CONTROL,OTHER,False,
+test-050,Ses seviyesini yükselt,ses seviyesini yükselt,DEVICE_CONTROL,OTHER,False,
+test-052,"Alarm nedir, kelime anlamı?","alarm nedir, kelime anlamı?",OTHER,ALARM,False,ALARM
+test-058,Işık hızını açıklar mısın?,ışık hızını açıklar mısın?,OTHER,DEVICE_CONTROL,False,DEVICE_CONTROL

@@ -1,0 +1,61 @@
+id,text,intent
+test-001,İZMİR'DE HAVA NASIL?,WEATHER
+test-002,yarın yagmur var mı,WEATHER
+test-003,Akşam sıcaklık düşecek mi?,WEATHER
+test-004,Pazar günü kar yağar mı?,WEATHER
+test-005,Hava kaç derece şimdi?,WEATHER
+test-006,Dışarı çıkarken şemsiye almalı mıyım?,WEATHER
+test-007,Berlin'de hava tahmini,WEATHER
+test-008,Rüzgâr çok kuvvetli mi?,WEATHER
+test-009,Sabah hava soğuk olur mu?,WEATHER
+test-010,Isparta için meteoroloji tahmini,WEATHER
+test-011,Beni 06:45'te uyandırır mısın?,ALARM
+test-012,ALARM KUR LÜTFEN,ALARM
+test-013,Sabahki alarmımı kaldır,ALARM
+test-014,Alarm 08:10 olsun,ALARM
+test-015,yarin beni uyandir,ALARM
+test-016,"Yedide kalkmam lazım, beni kaldır",ALARM
+test-017,Hafta içi alarmı aç,ALARM
+test-018,Pazartesi alarmımı iptal et,ALARM
+test-019,07.00'de çalsın ve beni uyandırsın,ALARM
+test-020,Çalar saati yediye ayarla,ALARM
+test-021,12 dakika geri sayım yap,TIMER
+test-022,90 saniye zamanlayıcı kur,TIMER
+test-023,zamanlayici durdur,TIMER
+test-024,5 dakika tutar mısın?,TIMER
+test-025,2 saat say,TIMER
+test-026,"Kalan zamanı göster, sayaç",TIMER
+test-027,Kronometreyi sıfırla,TIMER
+test-028,Yemek için dört dakikalık süre başlat,TIMER
+test-029,10 dakika sonra süre bitsin,TIMER
+test-030,Bir dakika geri say,TIMER
+test-031,Yarın 17:20'de ödevi hatırlat,REMINDER
+test-032,Akşam kapıyı kilitlemeyi hatırlatsana,REMINDER
+test-033,hatirlatma ekle,REMINDER
+test-034,Cumartesi kitabı iade etmeyi unutmayayım,REMINDER
+test-035,Perşembe randevumu anımsat,REMINDER
+test-036,Hatırlatmalarımı göster,REMINDER
+test-037,Yarın faturayı ödemem gerektiğini bana bildir,REMINDER
+test-038,Bana su almayı hatırlatır mısın?,REMINDER
+test-039,Market listesini hatırlatmayı iptal et,REMINDER
+test-040,Bunu daha sonra bana söyle,OTHER
+test-041,IŞIKLARI KAPAT!,DEVICE_CONTROL
+test-042,Mutfağın ışığını aç,DEVICE_CONTROL
+test-043,bluetooth'u aç,DEVICE_CONTROL
+test-044,WiFi'yi kapatır mısın?,DEVICE_CONTROL
+test-045,Sesi biraz artır,DEVICE_CONTROL
+test-046,Ekranın parlaklığını azalt,DEVICE_CONTROL
+test-047,Lambanın ışığını kıs,DEVICE_CONTROL
+test-048,Odayı aydınlat,DEVICE_CONTROL
+test-049,Telefonun ekranını kapat,DEVICE_CONTROL
+test-050,Ses seviyesini yükselt,DEVICE_CONTROL
+test-051,Havaalanı nerede?,OTHER
+test-052,"Alarm nedir, kelime anlamı?",OTHER
+test-053,Yarın yağmur yağıp yağmayacağını söyle ve alarm kur,OTHER
+test-054,Bana bir fıkra anlat,OTHER
+test-055,Yazdığım metni İngilizceye çevir,OTHER
+test-056,Bunu kapat,OTHER
+test-057,İstanbul'un nüfusu kaç?,OTHER
+test-058,Işık hızını açıklar mısın?,OTHER
+test-059,Zaman nedir?,OTHER
+test-060,Hatırlat ve zamanlayıcı başlat,OTHER

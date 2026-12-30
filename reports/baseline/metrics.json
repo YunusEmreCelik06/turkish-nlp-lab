@@ -1,0 +1,98 @@
+{
+  "examples": 60,
+  "correct": 49,
+  "accuracy": 0.8166666666666667,
+  "macro_f1": 0.8373090716423693,
+  "macro_f1_policy": "Unweighted average over labels with nonzero reference support.",
+  "per_label": {
+    "WEATHER": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.888888888888889,
+      "support": 10
+    },
+    "ALARM": {
+      "precision": 0.8888888888888888,
+      "recall": 0.8,
+      "f1": 0.8421052631578948,
+      "support": 10
+    },
+    "TIMER": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.888888888888889,
+      "support": 10
+    },
+    "REMINDER": {
+      "precision": 1.0,
+      "recall": 0.8888888888888888,
+      "f1": 0.9411764705882353,
+      "support": 9
+    },
+    "DEVICE_CONTROL": {
+      "precision": 0.8888888888888888,
+      "recall": 0.8,
+      "f1": 0.8421052631578948,
+      "support": 10
+    },
+    "OTHER": {
+      "precision": 0.5,
+      "recall": 0.8181818181818182,
+      "f1": 0.6206896551724137,
+      "support": 11
+    }
+  },
+  "confusion_matrix": {
+    "WEATHER": {
+      "WEATHER": 8,
+      "ALARM": 0,
+      "TIMER": 0,
+      "REMINDER": 0,
+      "DEVICE_CONTROL": 0,
+      "OTHER": 2
+    },
+    "ALARM": {
+      "WEATHER": 0,
+      "ALARM": 8,
+      "TIMER": 0,
+      "REMINDER": 0,
+      "DEVICE_CONTROL": 0,
+      "OTHER": 2
+    },
+    "TIMER": {
+      "WEATHER": 0,
+      "ALARM": 0,
+      "TIMER": 8,
+      "REMINDER": 0,
+      "DEVICE_CONTROL": 0,
+      "OTHER": 2
+    },
+    "REMINDER": {
+      "WEATHER": 0,
+      "ALARM": 0,
+      "TIMER": 0,
+      "REMINDER": 8,
+      "DEVICE_CONTROL": 0,
+      "OTHER": 1
+    },
+    "DEVICE_CONTROL": {
+      "WEATHER": 0,
+      "ALARM": 0,
+      "TIMER": 0,
+      "REMINDER": 0,
+      "DEVICE_CONTROL": 8,
+      "OTHER": 2
+    },
+    "OTHER": {
+      "WEATHER": 0,
+      "ALARM": 1,
+      "TIMER": 0,
+      "REMINDER": 0,
+      "DEVICE_CONTROL": 1,
+      "OTHER": 9
+    }
+  },
+  "source": "rule_based_v1",
+  "dataset": "test.csv",
+  "dataset_sha256": "a5deda37dbe52dedb7b7a5ad67413b8063e8e39464953cb6aa5a1ffcaccd6a0c"
+}

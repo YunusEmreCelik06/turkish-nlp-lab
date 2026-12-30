@@ -1,0 +1,13 @@
+id,text,normalized,expected,predicted,correct,rule_matches
+human-001,HAVA DURUMU,hava durumu,WEATHER,WEATHER,True,WEATHER
+human-002,BUGUN HAVA YAGMURLU MU?,bugun hava yagmurlu mu?,WEATHER,WEATHER,True,WEATHER
+human-003,MEVSIMLER,mevsımler,OTHER,OTHER,True,
+human-004,Su anda hangi mevsimdeyiz? yaz ne zaman baslayacak.,su anda hangi mevsimdeyiz? yaz ne zaman baslayacak.,OTHER,OTHER,True,
+human-005,MUZIK,muzık,OTHER,OTHER,True,
+human-006,BANA MOTIVE- YING YANG PARCASINI AC,bana motıve- yıng yang parcasını ac,OTHER,OTHER,True,
+human-007,SAAT,saat,OTHER,OTHER,True,
+human-008,1 OCAK SAAT 06:00 ALARM KUR,1 ocak saat 06:00 alarm kur,ALARM,ALARM,True,ALARM
+human-009,ZAMANLAYICI,zamanlayıcı,TIMER,TIMER,True,TIMER
+human-010,5 DAKIKALIK ZAMANLAYICI KUR,5 dakıkalık zamanlayıcı kur,TIMER,TIMER,True,TIMER
+human-011,HATIRLATICI,hatırlatıcı,REMINDER,REMINDER,True,REMINDER
+human-012,Haftaya sali aksami arkaslarim ile planim var,haftaya sali aksami arkaslarim ile planim var,OTHER,OTHER,True,

@@ -1,0 +1,37 @@
+id,text,intent
+dev-001,Bugün hava nasıl?,WEATHER
+dev-002,Yarın yağmur yağacak mı?,WEATHER
+dev-003,Ankara hava durumu,WEATHER
+dev-004,Dışarıda kaç derece?,WEATHER
+dev-005,Bu akşam rüzgar var mı?,WEATHER
+dev-006,Hafta sonu hava tahmini nedir?,WEATHER
+dev-007,Saat 07:30 için alarm kur,ALARM
+dev-008,Beni sabah uyandır,ALARM
+dev-009,Alarmı iptal et,ALARM
+dev-010,Yarınki alarmı değiştir,ALARM
+dev-011,Alarm açık mı?,ALARM
+dev-012,09:15 alarm ayarla,ALARM
+dev-013,5 dakika zamanlayıcı başlat,TIMER
+dev-014,Geri sayımı başlat,TIMER
+dev-015,30 saniye tut,TIMER
+dev-016,Zamanlayıcıyı durdur,TIMER
+dev-017,Kronometreyi aç,TIMER
+dev-018,10 dakika say,TIMER
+dev-019,Yarın beni dişçiye gitmem için hatırlat,REMINDER
+dev-020,18:00'de faturayı hatırlat,REMINDER
+dev-021,Alışverişi unutmayayım,REMINDER
+dev-022,Hatırlatmayı sil,REMINDER
+dev-023,Toplantıyı anımsat,REMINDER
+dev-024,Yarın ilacı hatırlat,REMINDER
+dev-025,IŞIĞI AÇ,DEVICE_CONTROL
+dev-026,Lambayı kapat,DEVICE_CONTROL
+dev-027,Ekran parlaklığını azalt,DEVICE_CONTROL
+dev-028,Wi-Fi aç,DEVICE_CONTROL
+dev-029,Bluetooth'u kapat,DEVICE_CONTROL
+dev-030,Sesi kıs,DEVICE_CONTROL
+dev-031,"Merhaba, nasılsın?",OTHER
+dev-032,İstanbul kaçıncı sırada?,OTHER
+dev-033,Bana bir hikâye anlat,OTHER
+dev-034,Saat kaç?,OTHER
+dev-035,Bunu yap,OTHER
+dev-036,Bir şarkı öner,OTHER

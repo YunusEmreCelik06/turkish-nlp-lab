@@ -1,0 +1,61 @@
+id,text,normalized,expected,predicted,correct,rule_matches
+blind-001,IŞIKLARI KAPAT!,ışıkları kapat!,DEVICE_CONTROL,DEVICE_CONTROL,True,DEVICE_CONTROL
+blind-002,Kronometreyi sıfırla,kronometreyi sıfırla,TIMER,TIMER,True,TIMER
+blind-003,Akşam sıcaklık düşecek mi?,akşam sıcaklık düşecek mi?,WEATHER,WEATHER,True,WEATHER
+blind-004,bluetooth'u aç,bluetooth'u aç,DEVICE_CONTROL,DEVICE_CONTROL,True,DEVICE_CONTROL
+blind-005,Bana su almayı hatırlatır mısın?,bana su almayı hatırlatır mısın?,REMINDER,REMINDER,True,REMINDER
+blind-006,Rüzgâr çok kuvvetli mi?,rüzgâr çok kuvvetli mi?,WEATHER,WEATHER,True,WEATHER
+blind-007,Hava kaç derece şimdi?,hava kaç derece şimdi?,WEATHER,WEATHER,True,WEATHER
+blind-008,Havaalanı nerede?,havaalanı nerede?,OTHER,OTHER,True,
+blind-009,Çalar saati yediye ayarla,çalar saati yediye ayarla,ALARM,OTHER,False,
+blind-010,"Kalan zamanı göster, sayaç","kalan zamanı göster, sayaç",TIMER,TIMER,True,TIMER
+blind-011,Yarın yağmur yağıp yağmayacağını söyle ve alarm kur,yarın yağmur yağıp yağmayacağını söyle ve alarm kur,OTHER,OTHER,True,WEATHER|ALARM
+blind-012,Sabah hava soğuk olur mu?,sabah hava soğuk olur mu?,WEATHER,WEATHER,True,WEATHER
+blind-013,2 saat say,2 saat say,TIMER,TIMER,True,TIMER
+blind-014,Pazartesi alarmımı iptal et,pazartesi alarmımı iptal et,ALARM,ALARM,True,ALARM
+blind-015,Dışarı çıkarken şemsiye almalı mıyım?,dışarı çıkarken şemsiye almalı mıyım?,WEATHER,OTHER,False,
+blind-016,Cumartesi kitabı iade etmeyi unutmayayım,cumartesi kitabı iade etmeyi unutmayayım,REMINDER,REMINDER,True,REMINDER
+blind-017,12 dakika geri sayım yap,12 dakika geri sayım yap,TIMER,TIMER,True,TIMER
+blind-018,Işık hızını açıklar mısın?,ışık hızını açıklar mısın?,OTHER,DEVICE_CONTROL,False,DEVICE_CONTROL
+blind-019,5 dakika tutar mısın?,5 dakika tutar mısın?,TIMER,TIMER,True,TIMER
+blind-020,Telefonun ekranını kapat,telefonun ekranını kapat,DEVICE_CONTROL,DEVICE_CONTROL,True,DEVICE_CONTROL
+blind-021,Isparta için meteoroloji tahmini,ısparta için meteoroloji tahmini,WEATHER,OTHER,False,
+blind-022,Alarm 08:10 olsun,alarm 08:10 olsun,ALARM,ALARM,True,ALARM
+blind-023,hatirlatma ekle,hatirlatma ekle,REMINDER,REMINDER,True,REMINDER
+blind-024,Pazar günü kar yağar mı?,pazar günü kar yağar mı?,WEATHER,WEATHER,True,WEATHER
+blind-025,yarın yagmur var mı,yarın yagmur var mı,WEATHER,WEATHER,True,WEATHER
+blind-026,İZMİR'DE HAVA NASIL?,izmir'de hava nasıl?,WEATHER,WEATHER,True,WEATHER
+blind-027,"Alarm nedir, kelime anlamı?","alarm nedir, kelime anlamı?",OTHER,ALARM,False,ALARM
+blind-028,10 dakika sonra süre bitsin,10 dakika sonra süre bitsin,TIMER,OTHER,False,
+blind-029,Akşam kapıyı kilitlemeyi hatırlatsana,akşam kapıyı kilitlemeyi hatırlatsana,REMINDER,REMINDER,True,REMINDER
+blind-030,Yarın 17:20'de ödevi hatırlat,yarın 17:20'de ödevi hatırlat,REMINDER,REMINDER,True,REMINDER
+blind-031,ALARM KUR LÜTFEN,alarm kur lütfen,ALARM,ALARM,True,ALARM
+blind-032,İstanbul'un nüfusu kaç?,istanbul'un nüfusu kaç?,OTHER,OTHER,True,
+blind-033,Bunu daha sonra bana söyle,bunu daha sonra bana söyle,OTHER,OTHER,True,
+blind-034,07.00'de çalsın ve beni uyandırsın,07.00'de çalsın ve beni uyandırsın,ALARM,ALARM,True,ALARM
+blind-035,Yemek için dört dakikalık süre başlat,yemek için dört dakikalık süre başlat,TIMER,OTHER,False,
+blind-036,Mutfağın ışığını aç,mutfağın ışığını aç,DEVICE_CONTROL,DEVICE_CONTROL,True,DEVICE_CONTROL
+blind-037,Hafta içi alarmı aç,hafta içi alarmı aç,ALARM,ALARM,True,ALARM
+blind-038,zamanlayici durdur,zamanlayici durdur,TIMER,TIMER,True,TIMER
+blind-039,Odayı aydınlat,odayı aydınlat,DEVICE_CONTROL,OTHER,False,
+blind-040,Market listesini hatırlatmayı iptal et,market listesini hatırlatmayı iptal et,REMINDER,REMINDER,True,REMINDER
+blind-041,Hatırlat ve zamanlayıcı başlat,hatırlat ve zamanlayıcı başlat,OTHER,OTHER,True,TIMER|REMINDER
+blind-042,90 saniye zamanlayıcı kur,90 saniye zamanlayıcı kur,TIMER,TIMER,True,TIMER
+blind-043,yarin beni uyandir,yarin beni uyandir,ALARM,ALARM,True,ALARM
+blind-044,Berlin'de hava tahmini,berlin'de hava tahmini,WEATHER,WEATHER,True,WEATHER
+blind-045,Perşembe randevumu anımsat,perşembe randevumu anımsat,REMINDER,REMINDER,True,REMINDER
+blind-046,Zaman nedir?,zaman nedir?,OTHER,OTHER,True,
+blind-047,Bunu kapat,bunu kapat,OTHER,OTHER,True,
+blind-048,Bir dakika geri say,bir dakika geri say,TIMER,TIMER,True,TIMER
+blind-049,Ekranın parlaklığını azalt,ekranın parlaklığını azalt,DEVICE_CONTROL,DEVICE_CONTROL,True,DEVICE_CONTROL
+blind-050,Ses seviyesini yükselt,ses seviyesini yükselt,DEVICE_CONTROL,OTHER,False,
+blind-051,Beni 06:45'te uyandırır mısın?,beni 06:45'te uyandırır mısın?,ALARM,ALARM,True,ALARM
+blind-052,WiFi'yi kapatır mısın?,wifi'yi kapatır mısın?,DEVICE_CONTROL,DEVICE_CONTROL,True,DEVICE_CONTROL
+blind-053,"Yedide kalkmam lazım, beni kaldır","yedide kalkmam lazım, beni kaldır",ALARM,OTHER,False,
+blind-054,Sesi biraz artır,sesi biraz artır,DEVICE_CONTROL,DEVICE_CONTROL,True,DEVICE_CONTROL
+blind-055,Bana bir fıkra anlat,bana bir fıkra anlat,OTHER,OTHER,True,
+blind-056,Hatırlatmalarımı göster,hatırlatmalarımı göster,REMINDER,REMINDER,True,REMINDER
+blind-057,Yazdığım metni İngilizceye çevir,yazdığım metni ingilizceye çevir,OTHER,OTHER,True,
+blind-058,Yarın faturayı ödemem gerektiğini bana bildir,yarın faturayı ödemem gerektiğini bana bildir,REMINDER,OTHER,False,
+blind-059,Sabahki alarmımı kaldır,sabahki alarmımı kaldır,ALARM,ALARM,True,ALARM
+blind-060,Lambanın ışığını kıs,lambanın ışığını kıs,DEVICE_CONTROL,DEVICE_CONTROL,True,DEVICE_CONTROL
